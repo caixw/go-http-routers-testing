@@ -9,9 +9,9 @@
 			"name": "dimfeld-httptreemux/v5",
 			"url": "https://github.com/dimfeld/httptreemux",
 			"memBytes": 0,
-			"nsPerOp": 1994,
+			"nsPerOp": 1590,
 			"allocsPerOp": 15,
-			"allocedBytesPerOp": 1560,
+			"allocedBytesPerOp": 1592,
 			"missFile": "discuz_dimfeld-httptreemux-v5.json",
 			"misses": 2
 		},
@@ -19,28 +19,28 @@
 			"id": "fasthttp-router",
 			"name": "fasthttp-router",
 			"url": "https://github.com/fasthttp/router",
-			"memBytes": 7280,
-			"nsPerOp": 3546,
+			"memBytes": 11120,
+			"nsPerOp": 3215,
 			"allocsPerOp": 20,
-			"allocedBytesPerOp": 2070
+			"allocedBytesPerOp": 2072
 		},
 		{
 			"id": "gorilla-mux",
 			"name": "gorilla-mux",
 			"url": "https://github.com/gorilla/mux",
-			"memBytes": 0,
-			"nsPerOp": 6349,
+			"memBytes": 5600,
+			"nsPerOp": 5824,
 			"allocsPerOp": 22,
-			"allocedBytesPerOp": 2674
+			"allocedBytesPerOp": 2772
 		},
 		{
-			"id": "issue9-mux-v7",
-			"name": "issue9-mux/v7",
+			"id": "issue9-mux-v9",
+			"name": "issue9-mux/v9",
 			"url": "https://github.com/issue9/mux",
 			"memBytes": 0,
-			"nsPerOp": 2636,
+			"nsPerOp": 2181,
 			"allocsPerOp": 16,
-			"allocedBytesPerOp": 1880
+			"allocedBytesPerOp": 1944
 		}
 	]
 }
