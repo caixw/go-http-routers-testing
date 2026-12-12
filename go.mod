@@ -13,7 +13,7 @@ require (
 	github.com/issue9/assert/v5 v5.0.0 // indirect
 	github.com/issue9/errwrap v0.4.0 // indirect
 	github.com/issue9/source v0.13.0 // indirect
-	github.com/klauspost/compress v1.20.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/molecule-man/go-brrr v1.0.1 // indirect
 	github.com/savsgio/gotils v0.0.0-20240704082632-aef3928b8a38 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
