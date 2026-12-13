@@ -14,8 +14,8 @@ github.com/issue9/sliceutil v0.18.0 h1:QLBRl5wZEQYpueCuYd3QvNradzVaBSL/xGIMSNWR7
 github.com/issue9/sliceutil v0.18.0/go.mod h1:trl6oQ2VvUgSV3jN7udd/GudxVa3XwUYxFaa0nhsiW4=
 github.com/issue9/source v0.13.0 h1:ldKX1YK1YtJRsEflz/w1zhEt+Lq0cs81wf5d5byHPoU=
 github.com/issue9/source v0.13.0/go.mod h1:oPRKYDdaMb/IVH4Si2o4X9/UmROcXi3NnoS4sgb7fz8=
-github.com/klauspost/compress v1.20.0 h1:a3C1ke2ohxFymNlb2HWAHjDeKCI90scRskErZkR0ezA=
-github.com/klauspost/compress v1.20.0/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
+github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/molecule-man/go-brrr v1.0.1 h1:cEjgx8hgNw6UGdhQ94SPDbPkKuRbkUcxBO3IzbGpA/o=
 github.com/molecule-man/go-brrr v1.0.1/go.mod h1:7ybW6/7gA3oKY45jOfVNjSJDtrr6ea4tzbsTkjmQDC4=
 github.com/savsgio/gotils v0.0.0-20240704082632-aef3928b8a38 h1:D0vL7YNisV2yqE55+q0lFuGse6U8lxlg7fYTctlT5Gc=
